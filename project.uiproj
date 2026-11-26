@@ -1,0 +1,6 @@
+{
+  "Name": "rpa-interoperabilidade-escolar",
+  "ProjectType": "Process",
+  "Description": "Automação RPA (UiPath) para conciliação e interoperabilidade de matrículas discentes entre ERP acadêmico e plataforma educacional.",
+  "MainFile": "Main.xaml"
+}

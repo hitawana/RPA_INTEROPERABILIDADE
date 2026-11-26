@@ -1,0 +1,26 @@
+################################################################################
+# Added by UiPath Studio
+# Prevent caching and local artifacts from being committed
+################################################################################
+.local/
+.screenshots/
+.storage/
+.storage/.runtime/
+.objects/**/.images/
+
+# Runtime outputs (keep folder via .gitkeep)
+Output/*
+!Output/.gitkeep
+
+# Sensitive data and local configuration (keep public example spreadsheets)
+Data/*.xlsx
+!Data/alunos_exemplo.xlsx
+!Data/Config.example.xlsx
+Data/Config.xlsx
+
+# Archives and environment secrets
+*.zip
+.env
+################################################################################
+# End of UiPath Studio & DevSecOps ignores
+################################################################################
