@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GiUYEu9WiUiRYJLBJzRY2g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="sso.lex.education/login" CVScreenId="8420e5b6-f616-4c6b-9b46-9b656f697ceb" CvElementArea="1348, 642, 28, 27" CvTextArea="1384, 644, 210, 22" CvTextArgument="Lembrar-se de mim" CvType="CheckBox" DesignTimeRectangle="1350, 637, 245, 36" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='mat-checkbox-1' tag='LABEL' /&gt;" Guid="308c0ec7-1ef3-4c26-aec0-fe4b06814387" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LEX - Learning Experience' /&gt;" SearchSteps="Selector, CV, SemanticSelector" SemanticSelectorArgument="The checkbox and help icon to remember login details." Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1386, 637, 209, 36" FuzzySelectorArgument="&lt;webctrl class='mat-checkbox-label' parentid='mat-checkbox-1' tag='SPAN' type='' aaname=' Lembrar-se de mim ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Lembrar-se de mim&amp;#xA;help' /&gt;" Guid="4e49ebe1-a4a4-4e4a-a8bb-2659e309f750" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="57b84dc425c6e290e38bb439527964c7.jpg" xmlns="">0jTOmuq5Lw0GaWHlc8aRbgQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Check</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

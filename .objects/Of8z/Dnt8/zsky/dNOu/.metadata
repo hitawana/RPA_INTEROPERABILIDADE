@@ -1,0 +1,17 @@
+﻿{
+  "Name": "[Open] Click turma",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "dNOum_dDpkysMA60l9cL6Q",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/dNOum_dDpkysMA60l9cL6Q",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/zskyxxGSUkuQ7QvouwTx-Q",
+  "Created": "2026-04-26T14:17:20.9919991Z",
+  "Updated": "2026-05-25T01:07:52.3841041Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Attach tela de Turmas",
+  "Type": "Screen",
+  "Id": "zskyxxGSUkuQ7QvouwTx-Q",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/zskyxxGSUkuQ7QvouwTx-Q",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/Dnt8jJVoI0mr53HFSJNfxg",
+  "Created": "2026-04-26T13:20:53.0250008Z",
+  "Updated": "2026-04-26T13:20:53.0250008Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

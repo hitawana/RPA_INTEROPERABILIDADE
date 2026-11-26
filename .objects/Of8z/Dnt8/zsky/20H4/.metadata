@@ -1,0 +1,13 @@
+﻿{
+  "Name": "[Remove] Click OK modal",
+  "Type": "Element",
+  "Id": "20H4p328JU-X-B7fgf1Vww",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/20H4p328JU-X-B7fgf1Vww",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/zskyxxGSUkuQ7QvouwTx-Q",
+  "Created": "2026-05-24T23:51:37.8864427Z",
+  "Updated": "2026-05-24T23:51:37.8864427Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

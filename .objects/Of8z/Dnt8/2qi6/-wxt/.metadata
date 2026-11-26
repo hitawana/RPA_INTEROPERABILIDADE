@@ -1,0 +1,17 @@
+﻿{
+  "Name": "[Add] Ativar campo Usuários",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "-wxtP_HKv0qGdZ6iwSRJLQ",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/-wxtP_HKv0qGdZ6iwSRJLQ",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/2qi6vsTVpEaXt6wjU7eqzw",
+  "Created": "2026-05-24T15:09:34.350909Z",
+  "Updated": "2026-05-25T00:24:07.1489072Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

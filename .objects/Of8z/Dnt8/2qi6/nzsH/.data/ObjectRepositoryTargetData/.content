@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-uKMS6nBX0C1VESsJGSWhw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="school.lex.education/turmas" DesignTimeRectangle="849, 768, 240, 59" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname=' Entendi ' tag='BUTTON' type='button' visibleinnertext='Entendi' /&gt;" Guid="57948a0a-5797-41f3-a1b9-c59d4b6c74b5" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LEX Education' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="75319e7be74413047fa774324763e675.jpg" xmlns="">0ZUK_QtE2iEaXF6CQNubQ3Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

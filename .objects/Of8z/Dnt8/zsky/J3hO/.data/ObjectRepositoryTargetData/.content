@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="F9UEKaF7BEKSxOJ_1tSuXA" Reference="nOhE4K--KUeCLaHQCPtVqw/J3hOhGFev0CxZww8tf2SLw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="school.lex.education/turmas" DesignTimeRectangle="176, 588, 1187, 60" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='option' tag='DIV' class='ng-option' /&gt;" Guid="1deb4eb0-0609-4d98-a2c0-1553c6b4263f" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LEX Education' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="ea5848b21ef5e68fd99a8de56adb8263.jpg" xmlns="">0xfsa7NhUpUWysuJXaxI-zQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

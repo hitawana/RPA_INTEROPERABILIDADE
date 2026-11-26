@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Digite sua senha",
+  "Type": "Element",
+  "TaxonomyType": "Password",
+  "Id": "_0nWevUl80uWuFg3WGFRrg",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/_0nWevUl80uWuFg3WGFRrg",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/Qaf5EmZ5vESS37PMHtZqEQ",
+  "Created": "2026-04-25T22:40:20.032751Z",
+  "Updated": "2026-04-25T22:40:20.032751Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

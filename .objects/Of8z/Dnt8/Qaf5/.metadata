@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome LEX - Learning Experience",
+  "Type": "Screen",
+  "Id": "Qaf5EmZ5vESS37PMHtZqEQ",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/Qaf5EmZ5vESS37PMHtZqEQ",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/Dnt8jJVoI0mr53HFSJNfxg",
+  "Created": "2026-04-25T13:45:07.9960232Z",
+  "Updated": "2026-04-25T13:45:07.9960232Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

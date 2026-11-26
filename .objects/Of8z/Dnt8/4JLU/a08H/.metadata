@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Click 'groupTurmas'",
+  "Type": "Element",
+  "Id": "a08H5B_wlU6xUvfRrrgA7w",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/a08H5B_wlU6xUvfRrrgA7w",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/4JLUy6f1YEK71SjorQGxtg",
+  "Created": "2026-04-26T01:07:07.7542502Z",
+  "Updated": "2026-04-26T01:07:07.7542502Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

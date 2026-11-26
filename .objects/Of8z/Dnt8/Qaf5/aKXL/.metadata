@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Entrar",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "aKXLweyvwkesf6Ni2oNCQg",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/aKXLweyvwkesf6Ni2oNCQg",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/Qaf5EmZ5vESS37PMHtZqEQ",
+  "Created": "2026-04-25T22:51:38.5516992Z",
+  "Updated": "2026-04-25T22:51:38.5516992Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

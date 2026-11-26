@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Dropdown Opcoes Autocomplete",
+  "Type": "Element",
+  "Id": "cxYLAx_KJEibmqpdDVvTaA",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/cxYLAx_KJEibmqpdDVvTaA",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/2qi6vsTVpEaXt6wjU7eqzw",
+  "Created": "2026-05-24T01:10:05.0690203Z",
+  "Updated": "2026-05-24T01:10:05.0690203Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

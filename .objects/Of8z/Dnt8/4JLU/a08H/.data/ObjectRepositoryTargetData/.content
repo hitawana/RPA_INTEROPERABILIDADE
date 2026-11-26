@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YCxVbcJ-G0ejAR-GWbaNQw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="school.lex.education/turmas" DesignTimeRectangle="174, 267, 122, 39" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='breadcrumb-item' tag='DIV' /&gt;" Guid="e142efa6-6404-40bc-8a22-fb937388df13" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LEX Education' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d945532de3ec36354f01f4c36f5f5548.jpg" xmlns="">0w34A-u0Uxk6fK3hrNHaCwQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

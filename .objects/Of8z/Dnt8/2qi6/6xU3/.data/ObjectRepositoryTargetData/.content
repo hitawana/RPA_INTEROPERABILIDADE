@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VBEWQeT5mkGleQjq0nsk-g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="school.lex.education/turmas" DesignTimeRectangle="1119, 821, 240, 59" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='Salvar' tag='BUTTON' type='button' class='btn btn-primary button-add' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Salvar' /&gt;" Guid="2e817afb-c93a-42e0-b152-cd1e67aeb475" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LEX Education' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1150, 836, 178, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Salvar' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' type='' class='' matching:class='fuzzy' fuzzylevel:class='0.0' visibleinnertext='Salvar' check:innerText='Salvar' /&gt;" Guid="52225202-5b65-4681-93c3-77f2e9f60f5a" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9181e14e6195f6365bb0c8f53524c030.jpg" xmlns="">0Q3q-RzLQAEyHiQqqf3pA7w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

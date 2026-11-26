@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Attach turma add",
+  "Type": "Screen",
+  "Id": "2qi6vsTVpEaXt6wjU7eqzw",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/2qi6vsTVpEaXt6wjU7eqzw",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/Dnt8jJVoI0mr53HFSJNfxg",
+  "Created": "2026-04-28T21:40:18.5800694Z",
+  "Updated": "2026-04-29T01:44:52.5857026Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

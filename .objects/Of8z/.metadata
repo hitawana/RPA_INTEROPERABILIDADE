@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome LEX - Learning Experience",
+  "Type": "App",
+  "Id": "Of8z24_-R0G7KnyX2XJAcw",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/Of8z24_-R0G7KnyX2XJAcw",
+  "Created": "2026-04-25T13:45:07.799406Z",
+  "Updated": "2026-04-25T13:45:07.799406Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

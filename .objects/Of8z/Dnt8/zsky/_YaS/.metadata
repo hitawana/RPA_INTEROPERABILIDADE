@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click 'close'",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "_YaS4R6XlkOx8FLLyhTbZg",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/_YaS4R6XlkOx8FLLyhTbZg",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/zskyxxGSUkuQ7QvouwTx-Q",
+  "Created": "2026-04-28T22:20:32.8442858Z",
+  "Updated": "2026-04-28T22:20:32.8442858Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

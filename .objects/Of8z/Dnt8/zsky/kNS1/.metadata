@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Digitar Aluno no Busca",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "kNS1_IPJvE6k1AFg8a1pIQ",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/kNS1_IPJvE6k1AFg8a1pIQ",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/zskyxxGSUkuQ7QvouwTx-Q",
+  "Created": "2026-05-03T13:53:09.0548987Z",
+  "Updated": "2026-05-03T13:53:09.0548987Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

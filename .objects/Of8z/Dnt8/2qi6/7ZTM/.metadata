@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Perfil",
+  "Type": "Element",
+  "Id": "7ZTM5G8FfU66BoY6yvZ_mQ",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/7ZTM5G8FfU66BoY6yvZ_mQ",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/2qi6vsTVpEaXt6wjU7eqzw",
+  "Created": "2026-05-05T23:42:36.0796093Z",
+  "Updated": "2026-05-05T23:42:36.0796093Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

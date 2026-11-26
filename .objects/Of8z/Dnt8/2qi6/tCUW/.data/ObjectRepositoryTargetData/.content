@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PxxiPiRfrUyCQnET9C-U2w" Reference="nOhE4K--KUeCLaHQCPtVqw/tCUWo_WBlEy_CfJ41YtKng" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="school.lex.education/turmas" DesignTimeRectangle="581, 496, 375, 36" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl type='text' tag='INPUT' parentclass='ng-input' idx='8'/&gt;" Guid="f73dad6d-a1bb-44a2-ba3a-783c1f5de89f" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LEX Education' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="956, 494, 37, 36" FullSelectorArgument="&lt;webctrl class='ng-arrow-wrapper' css-selector='body&amp;gt;seb-root&amp;gt;div&amp;gt;div&amp;gt;seb-edit-class&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;ng-select&amp;gt;div&amp;gt;span' idx='7' tag='SPAN' /&gt;" Guid="c2425cd8-dd0b-4ef8-b58f-bcb17df3c733" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2ab8c7a9a0d6a5d3eab41d9254a65744.jpg" xmlns="">018jmmdTB50ChDzfYQSnDpA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

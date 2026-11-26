@@ -1,0 +1,14 @@
+﻿{
+  "Name": "addAdicionar usuário",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "_dxRrt3N-ECV97xa2Iphfw",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/_dxRrt3N-ECV97xa2Iphfw",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/2qi6vsTVpEaXt6wjU7eqzw",
+  "Created": "2026-05-05T23:52:03.6084916Z",
+  "Updated": "2026-05-05T23:52:03.6084916Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

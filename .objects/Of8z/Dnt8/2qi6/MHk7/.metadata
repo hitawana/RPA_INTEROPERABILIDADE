@@ -1,0 +1,14 @@
+﻿{
+  "Name": "[Remove] Voltar para listagem",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "MHk7WH8fa0-vJ4a795-jxA",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/MHk7WH8fa0-vJ4a795-jxA",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/2qi6vsTVpEaXt6wjU7eqzw",
+  "Created": "2026-05-29T02:21:19.4719876Z",
+  "Updated": "2026-05-29T02:21:19.4719876Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

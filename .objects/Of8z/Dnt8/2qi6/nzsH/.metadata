@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Entendi",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "nzsHt6ecCU2bXuHqcSCUpg",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/nzsHt6ecCU2bXuHqcSCUpg",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/2qi6vsTVpEaXt6wjU7eqzw",
+  "Created": "2026-05-24T20:25:34.6501086Z",
+  "Updated": "2026-05-24T20:25:34.6501086Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

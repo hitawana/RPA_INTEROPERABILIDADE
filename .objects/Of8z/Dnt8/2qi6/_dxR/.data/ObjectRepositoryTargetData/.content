@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="P22iUTHqGkCSCcY6VG7tvw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="school.lex.education/turmas" DesignTimeRectangle="1472, 471, 388, 58" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='addAdicionar usuário' tag='BUTTON' type='button' class='btn btn-primary btn-with-icon' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='add&amp;#xA;Adicionar usuário' /&gt;" Guid="07f9c775-5327-411b-8831-4de9c2a61dd4" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LEX Education' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1590, 487, 195, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Adicionar usuário' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' class='span-with-icon' matching:class='fuzzy' fuzzylevel:class='0.0' tag='SPAN' type='' innertext='Adicionar usuário' check:innerText='Adicionar usuário' /&gt;" Guid="39f71e4c-d440-41a8-94a7-c1532cd421bd" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="08ce8acfa52dfca242ddda38f1b9940b.jpg" xmlns="">0VIAnENxbGUeTpHrFvq_U1Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

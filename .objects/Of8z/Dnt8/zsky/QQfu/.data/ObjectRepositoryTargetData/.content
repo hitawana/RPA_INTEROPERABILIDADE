@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GdbeBMV7M0-5Kgc3strzcA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="school.lex.education/turmas" DesignTimeRectangle="1076, 393, 258, 288" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;seb-root&amp;gt;div&amp;gt;div&amp;gt;seb-class&amp;gt;seb-table-class&amp;gt;div&amp;gt;div&amp;gt;seb-table-filtro-class&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;ng-select&amp;gt;ng-dropdown-panel&amp;gt;div' tag='DIV' /&gt;" Guid="c2cc87ce-401b-481b-b5f3-8aa12aebe110" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LEX Education' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1116, 403, 59, 36" FuzzySelectorArgument="&lt;webctrl tag='B' type='' class='seb-ngselect-tag' aaname='Todas' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Todas' /&gt;" Guid="e7853274-7eb3-4622-b727-b315f63ccd2c" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="3d9c95cbd5933dd31ab13dd8c95e8ef8.jpg" xmlns="">00HLp6zgloUGc1UeXLONpuQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScroll</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

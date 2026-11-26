@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sbBjC81vMEaxSIC_GIPQxw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="sso.lex.education/login" DesignTimeRectangle="1346, 361, 488, 132" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentname='login' tag='DIV' /&gt;" Guid="2d14f6b7-ac7e-463a-9fd3-3da4831a91bd" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LEX - Learning Experience' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1397, 408, 249, 32" FuzzySelectorArgument="&lt;webctrl tag='MAT-LABEL' type='' class='ng-tns-c62-0 ng-star-inserted' aaname='Digite seu login/e-mail*' matching:class='fuzzy' fuzzylevel:class='0.0' fuzzylevel:aaname='0.0' check:innerText='Digite seu login/e-mail*' /&gt;" Guid="85019cd1-6ea9-4674-9bd9-540f74e917ea" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8511d0f0e0657903af9981f429f2c937.jpg" xmlns="">09fu0UucDz0yGgdSXRrDULw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

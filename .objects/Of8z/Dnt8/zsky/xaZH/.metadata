@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Click Filtrar(1)",
+  "Type": "Element",
+  "Id": "xaZHSJQf20OHH4gvgojriw",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/xaZHSJQf20OHH4gvgojriw",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/zskyxxGSUkuQ7QvouwTx-Q",
+  "Created": "2026-04-26T14:07:40.725362Z",
+  "Updated": "2026-04-26T14:07:40.725362Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Click 'Entrar'",
+  "Type": "Element",
+  "Id": "y2H4AJcTPku87cf1zH0nDw",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/y2H4AJcTPku87cf1zH0nDw",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/hgsefhZn-UaaJ-aUEhMPTw",
+  "Created": "2026-04-25T23:04:47.962124Z",
+  "Updated": "2026-04-25T23:04:47.962124Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

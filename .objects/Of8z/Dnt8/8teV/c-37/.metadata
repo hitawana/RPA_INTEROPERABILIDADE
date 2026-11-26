@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Aluno",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "c-374YHQJkiv-RmlWe6QTg",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/c-374YHQJkiv-RmlWe6QTg",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/8teVE6wm9EGegsfiaTKjXw",
+  "Created": "2026-05-03T20:04:10.9813546Z",
+  "Updated": "2026-05-03T20:04:10.9813546Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

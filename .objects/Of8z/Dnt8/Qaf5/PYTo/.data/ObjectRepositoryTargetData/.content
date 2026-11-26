@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="f8-o3T00N0W4cL1hrW-4vQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="sso.lex.education/products" DesignTimeRectangle="27, 726, 586, 162" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;sso-root&amp;gt;lex-user-portal-page&amp;gt;lex-backdrop&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;section&amp;gt;lex-card&amp;gt;div&amp;gt;a&amp;gt;div' idx='3' tag='DIV' /&gt;" Guid="75c0c420-263a-4f0c-ac71-ed40f2cfe27a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LEX - Learning Experience' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="0, 0, 0, 0" FullSelectorArgument="&lt;webctrl aaname=' Admin Operação ' tag='LI' /&gt;" Guid="3c2bef5a-9e92-48a6-8a94-a98f7e15c361" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="412c5885d4d5c118c998ca33e291c733.jpg" xmlns="">09zDwx2e6DUGEeUi6smXlwA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

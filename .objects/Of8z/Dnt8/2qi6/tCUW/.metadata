@@ -1,0 +1,14 @@
+﻿{
+  "Name": "[Add] Digitar nome no autocomplete",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "tCUWo_WBlEy_CfJ41YtKng",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/tCUWo_WBlEy_CfJ41YtKng",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/2qi6vsTVpEaXt6wjU7eqzw",
+  "Created": "2026-04-29T01:15:45.6436758Z",
+  "Updated": "2026-04-29T01:15:45.6436758Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

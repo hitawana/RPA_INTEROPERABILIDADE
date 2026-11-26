@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="M2TLZK5vokSrGNrOty88pg" Reference="nOhE4K--KUeCLaHQCPtVqw/cxYLAx_KJEibmqpdDVvTaA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="school.lex.education/turmas" DesignTimeRectangle="175, 475, 818, 243" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='NG-DROPDOWN-PANEL' class='ng-dropdown-panel ng-select-multiple ng-select-bottom' matching:class='fuzzy' fuzzylevel:class='0.0' aria-label='Options list' /&gt;" Guid="3b1c65f9-07e3-4cdc-94fc-5d5c82013071" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LEX Education' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="0f9b1e71cb22c83857702ac8f574e19f.jpg" xmlns="">0qfQJyM2uYEu1v3g7p6z7yA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Colaborador da escola",
+  "Type": "Element",
+  "Id": "Cg42KQKNnkWet1b0ON2P3A",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/Cg42KQKNnkWet1b0ON2P3A",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/Qaf5EmZ5vESS37PMHtZqEQ",
+  "Created": "2026-04-25T13:49:52.5448341Z",
+  "Updated": "2026-04-25T13:49:52.5448341Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

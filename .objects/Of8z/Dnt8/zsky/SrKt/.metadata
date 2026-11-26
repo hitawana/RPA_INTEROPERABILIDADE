@@ -1,0 +1,17 @@
+﻿{
+  "Name": "[Filter] Selecionar série",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "SrKtu6sqf0aWiZj58QF81A",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/SrKtu6sqf0aWiZj58QF81A",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/zskyxxGSUkuQ7QvouwTx-Q",
+  "Created": "2026-04-26T13:29:38.9430811Z",
+  "Updated": "2026-04-26T13:50:45.096143Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Mouse Scroll 'Todas'",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "cJ3AotLg5EaGu4HZiY9pkA",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/cJ3AotLg5EaGu4HZiY9pkA",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/zskyxxGSUkuQ7QvouwTx-Q",
+  "Created": "2026-04-26T17:33:31.6409945Z",
+  "Updated": "2026-04-26T17:33:31.6409945Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

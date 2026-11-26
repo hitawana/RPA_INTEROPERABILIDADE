@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Digitar email",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "E2IL8zHMr02_Iu-XXAbMZg",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/E2IL8zHMr02_Iu-XXAbMZg",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/Qaf5EmZ5vESS37PMHtZqEQ",
+  "Created": "2026-04-25T22:30:04.3602118Z",
+  "Updated": "2026-04-25T22:30:04.3602118Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

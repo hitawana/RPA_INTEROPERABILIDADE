@@ -1,0 +1,17 @@
+﻿{
+  "Name": "[Extract] Extrair tabela",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "HSQU8z_iW0WR6zVDqGjdiQ",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/HSQU8z_iW0WR6zVDqGjdiQ",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/8teVE6wm9EGegsfiaTKjXw",
+  "Created": "2026-04-26T21:55:24.3119328Z",
+  "Updated": "2026-04-26T21:58:12.218478Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

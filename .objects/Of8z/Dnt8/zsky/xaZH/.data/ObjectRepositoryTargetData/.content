@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="WZ9depx7XEazWCktY-rBvw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="school.lex.education/turmas" DesignTimeRectangle="174, 572, 2059, 84" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='lex-table-row' tag='DIV' /&gt;" Guid="a29633ab-d883-4887-87b4-2d9e7cb99378" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LEX Education' /&gt;" SearchSteps="Selector, SemanticSelector" SemanticSelectorArgument="The header row for the list of classes, containing a checkbox for bulk selection and sortable columns for 'Código', 'Nome', 'Série', 'Turno', 'Ano letivo', and 'Produtos'." Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6de43cbe94502480fe1b100606086787.jpg" xmlns="">06tLmOUuIw0e9IDyzwEBU_g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

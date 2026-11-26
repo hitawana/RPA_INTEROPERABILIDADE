@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Busca",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "gXDYgY68SEKXTqpFmbqi6Q",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/gXDYgY68SEKXTqpFmbqi6Q",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/8teVE6wm9EGegsfiaTKjXw",
+  "Created": "2026-04-26T21:26:01.3917233Z",
+  "Updated": "2026-04-26T21:26:01.3917233Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

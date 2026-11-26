@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="fDKJf0ssjUykNc3nwp4bog" Reference="nOhE4K--KUeCLaHQCPtVqw/SrKtu6sqf0aWiZj58QF81A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="school.lex.education/turmas" CVScreenId="274f0f07-418f-443e-a7a7-ea4e9e04ef67" DesignTimeRectangle="1030, 672, 294, 69" ElementType="CheckBox" ElementVisibilityArgument="Interactive" Guid="12d2f268-c618-43c1-bb3d-32b09ee1910f" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LEX Education' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.FullSelectorArgument>
+        <p:InArgument x:TypeArguments="x:String">
+          <p:CSharpValue x:TypeArguments="x:String">"&lt;webctrl innerText='" + in_strSerie + "' tag='DIV' /&gt;"</p:CSharpValue>
+        </p:InArgument>
+      </TargetAnchorable.FullSelectorArgument>
+      <imageRef attrName="InformativeScreenshot" originalValue="9de74448d4e60be44bb9d4a27f173687.jpg" xmlns="">0LzomEBwutk6-78XniFir1g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

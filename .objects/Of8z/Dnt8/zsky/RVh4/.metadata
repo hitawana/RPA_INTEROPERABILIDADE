@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click Filtrar",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "RVh4ntn7wkuYS0-8IX-rvw",
+  "Reference": "nOhE4K--KUeCLaHQCPtVqw/RVh4ntn7wkuYS0-8IX-rvw",
+  "ParentRef": "nOhE4K--KUeCLaHQCPtVqw/zskyxxGSUkuQ7QvouwTx-Q",
+  "Created": "2026-04-26T14:05:50.162371Z",
+  "Updated": "2026-04-26T14:05:50.162371Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

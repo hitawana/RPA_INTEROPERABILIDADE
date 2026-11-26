@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DaeLGZV2S0afhTtKpE5xDg" Reference="nOhE4K--KUeCLaHQCPtVqw/-wxtP_HKv0qGdZ6iwSRJLQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="school.lex.education/turmas" DesignTimeRectangle="956, 731, 37, 36" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='ng-arrow-wrapper' css-selector='body&amp;gt;seb-root&amp;gt;div&amp;gt;div&amp;gt;seb-edit-class&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;ng-select&amp;gt;div&amp;gt;span' idx='7' tag='SPAN' /&gt;" Guid="5d2aabdd-cd77-45ca-8bb9-a3e76e652544" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LEX Education' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="63b761ce4b2794474dd56fd896d882d3.jpg" xmlns="">0O3NibAWhlkWnhjBKPDWCsg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
